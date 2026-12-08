@@ -1,0 +1,4 @@
+node_modules/
+dist/
+lab6-server/data/feedback.jsonl
+*.log
